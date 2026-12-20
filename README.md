@@ -10,8 +10,6 @@ MEng Robotics and Artificial Intelligence, Department of Computer Science, Unive
 
 **Ariados** is a mechanically driven hexapod cave-exploring robot prototype inspired by terrestrial hexapods and semi-aquatic spiders. The design converts continuous rotary input into an alternating-tripod walking gait using a six-bar linkage per leg, paired with a belt-and-bevel drivetrain, a rear tether/spool feeder (spinneret), and a passive float-activated clutch mechanism for water response.
 
-> **GitHub Repository Description (suggested):**  
-> `COMP0205 Mechatronics & Making (UCL Group 4) — Ariados: a mechanically driven hexapod cave-exploring robot with six-bar walking linkages, drivetrain, tether spool, and passive float clutch.`
 
 ---
 
@@ -34,7 +32,6 @@ Ariados/
 │   └── figures/
 │       └── legs_stick_pic.fig               # Saved MATLAB figure of leg stick linkage
 └── docs/                                    # Technical drawings, schematics & design PDFs
-    ├── design_report_template.pdf           # COMP0205 2026-27 Design Report Template
     ├── schematics/
     │   ├── Ariados_depth_stack_1x.pdf       # Leg depth-stacking schematic (1x)
     │   └── Ariados_leg_linkage_schematics_2x.pdf # Leg linkage schematics (2x)
